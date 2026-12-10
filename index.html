@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sumiya | Professional Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f9fc;
+  color: #17243a;
+  line-height: 1.7;
+}
+
+header {
+  background: #102542;
+  color: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #62c5ff;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #62c5ff;
+}
+
+.hero {
+  background: linear-gradient(135deg, #102542, #194b78);
+  color: white;
+  padding: 100px 8%;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 43px;
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: #62c5ff;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  color: #e2edf8;
+}
+
+.btn {
+  display: inline-block;
+  background: #62c5ff;
+  color: #102542;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 7px;
+  font-weight: bold;
+  margin: 5px;
+}
+
+.btn:hover {
+  background: white;
+}
+
+section {
+  padding: 65px 8%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  color: #102542;
+  margin-bottom: 30px;
+}
+
+.about {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns:
+  repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px #dce3ed;
+}
+
+.card h3 {
+  color: #17619a;
+  margin-bottom: 10px;
+}
+
+.card a {
+  color: #17619a;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.skills {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill {
+  background: #e1f1ff;
+  color: #174c76;
+  padding: 10px 18px;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.contact {
+  text-align: center;
+  background: #eaf2fa;
+}
+
+.contact a {
+  color: #17619a;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer {
+  background: #102542;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 75px 6%;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  section {
+    padding: 50px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Sumiya.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Hello, I'm <span>Sumiya</span></h1>
+  <h2>Mathematics Student | Aspiring AI Developer</h2>
+  <p>
+    I am passionate about technology, mathematics,
+    database systems and artificial intelligence.
+    I enjoy learning new skills and building practical
+    projects to solve real-world problems.
+  </p>
+  <a href="#projects" class="btn">Explore My Projects</a>
+  <a href="#contact" class="btn">Contact Me</a>
+</div>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="about">
+    <p>
+      I am a Post ADP Mathematics student at
+      BZU, CASPAM. I have an interest in
+      programming, database management,
+      artificial intelligence and web development.
+
+      My goal is to combine mathematical thinking
+      with modern technology to develop useful
+      digital solutions. I am continuously improving
+      my technical and professional skills.
+    </p>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="section-title">Education</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Post ADP Mathematics</h3>
+      <p>Centre for Advanced Studies in Pure
+      and Applied Mathematics (CASPAM)</p>
+      <p>Bahauddin Zakariya University (BZU)</p>
+      <p>Currently Studying</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">My Skills</h2>
+  <div class="skills">
+    <span class="skill">Python</span>
+    <span class="skill">HTML</span>
+    <span class="skill">CSS</span>
+    <span class="skill">SQL</span>
+    <span class="skill">PostgreSQL</span>
+    <span class="skill">DBMS</span>
+    <span class="skill">GitHub</span>
+    <span class="skill">Streamlit</span>
+    <span class="skill">AI Tools</span>
+    <span class="skill">Problem Solving</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">My Projects</h2>
+  <div class="cards">
+
+    <div class="card">
+      <h3>Inventory Management System</h3>
+      <p>A database project designed to
+      manage inventory, products and stock
+      records using DBMS concepts.</p>
+      <a href="#">Project Link</a>
+    </div>
+
+    <div class="card">
+      <h3>Graph-Based Recommendation System</h3>
+      <p>An academic project exploring
+      graph representations and
+      recommendation techniques.</p>
+      <a href="#">Project Details</a>
+    </div>
+
+    <div class="card">
+      <h3>English-Urdu Translator</h3>
+      <p>A language translation application
+      developed as a practical AI project.</p>
+      <a href="#">Project Link</a>
+    </div>
+
+    <div class="card">
+      <h3>Scientific Calculator</h3>
+      <p>A web-based calculator project
+      for mathematical computations.</p>
+      <a href="#">Project Link</a>
+    </div>
+
+    <div class="card">
+      <h3>AI Agent</h3>
+      <p>An AI-powered application developed
+      to explore intelligent assistance
+      and automation.</p>
+      <a href="#">Project Link</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="achievements">
+  <h2 class="section-title">My Goals</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Continuous Learning</h3>
+      <p>Improving technical and analytical skills.</p>
+    </div>
+    <div class="card">
+      <h3>Professional Growth</h3>
+      <p>Seeking internships and career opportunities.</p>
+    </div>
+    <div class="card">
+      <h3>Building Projects</h3>
+      <p>Turning ideas into practical digital solutions.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">Let's Connect</h2>
+  <p>I am open to learning opportunities,
+  internships and professional connections.</p>
+
+  <p style="margin-top:20px">
+    Email:
+    <a href="mailto:YOUR_EMAIL@gmail.com">
+      YOUR_EMAIL@gmail.com
+    </a>
+  </p>
+
+  <p>
+    LinkedIn:
+    <a href="YOUR_LINKEDIN_URL" target="_blank">
+      Visit My LinkedIn
+    </a>
+  </p>
+
+  <p>
+    GitHub:
+    <a href="YOUR_GITHUB_URL" target="_blank">
+      Visit My GitHub
+    </a>
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Sumiya | Personal Portfolio</p>
+  <p>Designed with passion and creativity.</p>
+</footer>
+
+</body>
+  </html>
+  
